@@ -1,0 +1,266 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-body: #0a1128;
+    --bg-card: #2a2a2a;
+    --text-main: #ffffff;
+    --text-muted: #b3b3b3;
+    --border: #444444;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-body);
+    background-image: linear-gradient(135deg, #0a1128 0%, #121d45 100%);
+    color: var(--text-main);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.institute-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: transparent;
+    padding: 12px 35px;
+    border-radius: 50px;
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.6), inset 0 0 15px rgba(59, 130, 246, 0.3);
+    margin-bottom: 15px;
+    transition: all 0.4s ease;
+    cursor: default;
+}
+
+.institute-badge:hover {
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.9), inset 0 0 20px rgba(59, 130, 246, 0.5);
+    transform: scale(1.05);
+}
+
+.institute-badge .icon {
+    font-size: 26px;
+}
+
+.institute-badge h1 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.form-card {
+    background-color: transparent;
+    margin-bottom: 40px;
+}
+
+.form-card h2, .results-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--text-main);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--text-main);
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+input::placeholder {
+    color: #777777;
+}
+
+.btn {
+    width: 100%;
+    padding: 18px;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+    box-shadow: 0 0 15px rgba(30, 58, 138, 0.4);
+}
+
+.btn:hover {
+    background-color: #2b4cba;
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.6);
+}
+
+.btn-mercy {
+    background-color: #7c3aed;
+    box-shadow: 0 0 15px rgba(124, 58, 237, 0.4);
+}
+
+.btn-mercy:hover {
+    background-color: #8b5cf6;
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.7);
+}
+
+.error-box {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #ef4444;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.d-none { display: none !important; }
+
+.report-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.student-card {
+    background-color: var(--bg-card);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-right: 4px solid #3b82f6;
+}
+
+.mercy-card {
+    border-right-color: #8b5cf6;
+    background-color: rgba(139, 92, 246, 0.05);
+}
+
+.student-info h3 {
+    font-size: 20px;
+    color: var(--text-main);
+    margin-bottom: 5px;
+}
+
+.student-info p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.stat-badge {
+    color: var(--text-main);
+    font-size: 15px;
+    background: rgba(255,255,255,0.05);
+    padding: 5px 12px;
+    border-radius: 6px;
+}
+
+.result-pass {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    align-self: flex-start;
+}
+
+.mercy-summary {
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.mercy-summary h3 { color: #c4b5fd; margin-bottom: 10px; }
+
+.empty-msg {
+    text-align: center;
+    color: #94a3b8;
+    padding: 20px;
+}
+
+.student-row {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-right: 4px solid #3b82f6;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.student-row .name { font-weight: 700; font-size: 16px; }
+.student-row .info { color: var(--text-muted); font-size: 13px; }
+
+.avg-badge {
+    background: rgba(59, 130, 246, 0.2);
+    color: #93c5fd;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .institute-badge { padding: 10px 20px; }
+    .institute-badge h1 { font-size: 18px; }
+    .institute-badge .icon { font-size: 20px; }
+    .subtitle { font-size: 16px; }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معهد الدلتا العالي لنظم المعلومات</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="institute-badge">
+                <span class="icon">🎓</span>
+                <h1>معهد الدلتا العالي لنظم المعلومات</h1>
+            </div>
+            <p class="subtitle">نظام إدارة النتائج</p>
+        </header>
+
+        <div id="errorBox" class="error-box d-none"></div>
+
+        <section class="form-card">
+            <h2>إضافة طالب جديد</h2>
+            
+            <div class="input-group">
+                <label>رقم الجلوس</label>
+                <input type="text" id="id" placeholder="مثال: 1001">
+            </div>
+
+            <div class="input-group">
+                <label>اسم الطالب</label>
+                <input type="text" id="name" placeholder="اسم الطالب الكامل">
+            </div>
+
+            <div class="input-group">
+                <label>الدرجة الأولى</label>
+                <input type="number" id="grade1" placeholder="0 - 100">
+            </div>
+
+            <div class="input-group">
+                <label>الدرجة الثانية</label>
+                <input type="number" id="grade2" placeholder="0 - 100">
+            </div>
+
+            <div class="input-group">
+                <label>الدرجة الثالثة</label>
+                <input type="number" id="grade3" placeholder="0 - 100">
+            </div>
+
+            <div class="input-group">
+                <label>نسبة الحضور (%)</label>
+                <input type="number" id="attendance" placeholder="0 - 100">
+            </div>
+
+            <button id="addBtn" class="btn">إضافة الطالب</button>
+        </section>
+
+        <section class="mt-4">
+            <h2 class="results-title">الطلاب المضافون</h2>
+            <div id="studentsListBox" class="report-grid">
+                <p class="empty-msg">لا يوجد طلاب مسجلين. أضف طالباً جديداً.</p>
+            </div>
+        </section>
+
+        <br>
+
+        <section>
+            <button id="mercyBtn" class="btn btn-mercy">تفعيل لجنة الرأفة</button>
+        </section>
+
+        <br>
+
+        <section class="mt-4">
+            <h2 class="results-title">التقرير النهائي</h2>
+            <div id="reportBox" class="report-grid">
+                <p class="empty-msg">لم يتم تفعيل لجنة الرأفة بعد.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
